@@ -1,6 +1,0 @@
-brightness=60
-warmth=2
-mode=dark_room
-hasCustom=0
-customBrightness=50
-customWarmth=0
